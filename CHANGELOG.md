@@ -14,3 +14,16 @@ All notable changes to NATO_PHONETIC_TRAINING will be documented in this file.
 - Changed: Update README.md
 - Added: Add files via upload
 - Added: Add files via upload
+
+## Roadmap archive — 2026-08-10 — ROADMAP.md
+
+<details>
+<summary>Original roadmap snapshot</summary>
+
+```markdown
+# Roadmap
+
+Single-file HTML/JS NATO phonetic alphabet trainer for IT support calls. Multiple drills, TTS, Web Audio SFX, installable offline shell, alternate packs, and local analytics.
+```
+
+</details>
