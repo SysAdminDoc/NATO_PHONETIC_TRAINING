@@ -11,6 +11,16 @@ A zero-dependency web app with multiple training modes, persistent progress trac
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-222?logo=github)
 
+<p align="center">
+  <a href="https://ko-fi.com/X8K126YVER">
+    <img height="42" src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" alt="Buy me a coffee on Ko-fi" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><em>If this project helps you, a coffee helps me keep working on it.</em></sub>
+</p>
+
 ---
 
 ## Demo
