@@ -2,6 +2,10 @@
 
 All notable changes to NATO_PHONETIC_TRAINING will be documented in this file.
 
+## Unreleased
+
+- Changed: the IT practice samples and the converter's placeholder use generic server names and a contoso.com address. The offline cache name moved to v3 so returning visitors get the new page.
+
 ## [v0.2.0] - 2026-08-03
 
 - Added alternate alphabet packs, radio digit variants, accessibility preferences, and persisted TTS controls.
